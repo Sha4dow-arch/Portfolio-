@@ -1,0 +1,88 @@
+/* Apply basic reset and set font */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #71b7e6, #9b59b6); /* A nice background gradient */
+    font-family: Arial, sans-serif;
+    display: flex; /* Flexbox for centering */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Full viewport height */
+}
+
+/* Styles for the main form container */
+#form {
+    background-color: #ffffff; /* White background for the form box */
+    padding: 30px 40px;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Subtle shadow */
+    width: 350px; /* Set a fixed width */
+    text-align: center; /* Center the h1 and inner elements (if not using flex) */
+}
+
+/* Styles for the heading */
+#form h1 {
+    color: #333333;
+    margin-bottom: 25px;
+    font-size: 24px;
+    border-bottom: 2px solid #9b59b6; /* Underline effect */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* General form element styling for spacing */
+#form form {
+    text-align: left; /* Align labels and inputs to the left within the form */
+}
+
+/* Styles for labels */
+#form label {
+    display: block; /* Make label take up full width for better alignment */
+    font-weight: bold;
+    color: #555555;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+/* Styles for text and password inputs */
+#form input[type="text"],
+#form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Include padding/border in the element's total width and height */
+    font-size: 16px;
+}
+
+/* Styles for the submit button */
+#btn {
+    width: 100%;
+    background-color: #9b59b6; /* Purple button color */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease; /* Smooth hover transition */
+}
+
+#btn:hover {
+    background-color: #8e44ad; /* Darker purple on hover */
+}
+
+/* Styles for links (Register, Forgot Password) */
+#form a {
+    color: #71b7e6; /* Blue link color */
+    text-decoration: none; /* Remove underline */
+    font-weight: 500;
+    transition: color 0.3s ease;
+    margin-left: 5px; /* Separate link from 'sign up' label */
+}
+
+#form a:hover {
+    color: #4a90e2; /* Darker blue on hover */
+    text-decoration: underline; /* Add underline on hover */
+}
